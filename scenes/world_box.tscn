@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://by8rkeccph38k"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_l7op4"]
+normal = Vector2(0, 1)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_fc0r5"]
+normal = Vector2(-1, 0)
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_usdge"]
+
+[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_da5wy"]
+normal = Vector2(1, 0)
+
+[node name="WorldBox" type="StaticBody2D" unique_id=428243006]
+
+[node name="Top" type="CollisionShape2D" parent="." unique_id=402559209]
+position = Vector2(0, -324)
+shape = SubResource("WorldBoundaryShape2D_l7op4")
+
+[node name="Right" type="CollisionShape2D" parent="." unique_id=581075258]
+position = Vector2(580, 0)
+shape = SubResource("WorldBoundaryShape2D_fc0r5")
+
+[node name="Bottom" type="CollisionShape2D" parent="." unique_id=157718089]
+position = Vector2(0, 324)
+shape = SubResource("WorldBoundaryShape2D_usdge")
+
+[node name="Left" type="CollisionShape2D" parent="." unique_id=1582554890]
+position = Vector2(-580, 0)
+shape = SubResource("WorldBoundaryShape2D_da5wy")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1397436321]
+offset_left = -580.0
+offset_top = -324.0
+offset_right = 580.0
+offset_bottom = 324.0
+color = Color(0.1254902, 0.1254902, 0.1254902, 1)
